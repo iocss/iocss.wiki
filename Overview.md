@@ -11,7 +11,7 @@ The core elements of the concept are:
 
 * Interface (HTML structure and naming convention)
 * Object
-* Component (is also an object)
+* Component (it is also an object but consist of multiple objects)
 
 They are organized by layered architecture:
 
