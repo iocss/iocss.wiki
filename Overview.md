@@ -33,11 +33,11 @@ Scope (local to global) goes up from bottom to up, CSS specificity goes down fro
 
 4. Domain (Definitions, Component composing and modifications for specific domain)
    1. Project (progect-specific composing and modifications)
-      1. Object (project-specific definitions adn modifications)
-      2. Component (project-specific definitions adn modifications)
+      1. Object
+      2. Component
    2. Page (page-specific composing and modifications)
-      1. Object (page-specific definitions adn modifications)
-      2. Component (page-specific definitions adn modifications)
+      1. Object
+      2. Component
 
 Scope (local to global) goes up from bottom to up and from Domain layer to Base layer, CSS specificity goes up from top to down and Base layer to Domain layer.
 
