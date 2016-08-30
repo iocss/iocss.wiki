@@ -22,8 +22,9 @@ They are organized by layered architecture:
 1. Interface (structure definition and naming convention)
    * Primitive Interface
    * User-defined Interface
-2. Object (element style)
-   1. Base (foundation, normalization for premitive element)
+2. Object (premitive element)
+   1. Generic (foundation, normalization by element selector)
+   2. Base (element style by implementing interface)
 3. Component (object composing)
    1. Base (foundation, normalization for component)
    2. Layout
@@ -39,7 +40,7 @@ Scope (local to global) goes up from bottom to up, CSS specificity goes down fro
 
 Scope (local to global) goes up from bottom to up and from Domain layer to Base layer, CSS specificity goes up from top to down and Base layer to Domain layer.
 
-## Utiliy
+### Utiliy
 
 * Utility
 
