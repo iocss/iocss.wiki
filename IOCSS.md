@@ -65,7 +65,7 @@ A variant of Premitive Interface is also User-defined Interface if it is a domai
 
 ## Object
 
-Object is just like a Atom of Atomic Design.
+Object is just like an Atom of Atomic Design.
 
 ## Component
 
