@@ -27,7 +27,7 @@ For example, both [the media object](http://www.stubbornella.org/content/2010/06
    * Premitive Interface
    * User-defined Interface
 
-Interface can be replaced with [Custom Elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Custom_Elements) of [Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components)
+In some case, Interface might be replaced with [Custom Elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Custom_Elements) of [Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components)
 
 ### Presentation Layer (CSS)
 
