@@ -21,7 +21,7 @@ They are organized by layered architecture:
 
 Interface defines HTML structure and naming convention.
 For example, both [the media object](http://www.stubbornella.org/content/2010/06/25/the-media-object-saves-hundreds-of-lines-of-code/) and [the flag object](http://csswizardry.com/2013/05/the-flag-object/) without presentaion are also Interface.
-(This can be replaced with [Custom Elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Custom_Elements) of [Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components))
+(Interface can be replaced with [Custom Elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Custom_Elements) of [Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components))
 
 1. Interface (structure definition and naming convention)
    1. Object Interface
