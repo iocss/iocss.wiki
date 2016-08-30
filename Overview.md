@@ -13,7 +13,7 @@ The core elements of the concept are:
 * Object
 * Component (it is also an object but consist of multiple objects)
 
-They are organized by layered architecture:
+They are organized by layered architecture.
 
 ## Layered Architecture
 
