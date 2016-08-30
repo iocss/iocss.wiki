@@ -62,3 +62,12 @@ As the list interface has `<interface>__item`, you can interchangeably replace t
 
 User-defined Inteface is the interface whose structure isn't defined by W3C/WHATWG specs.
 The variants, which is domain-specific interface, of Premitive Interface are also User-defined Interface.
+
+## Object
+
+Object is just like a Atom of Atomic Design.
+
+## Component
+
+Component is just like Molecules and Organisms of Atomic Design
+It's important that everything can be a component including nested component.
