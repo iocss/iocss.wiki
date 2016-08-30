@@ -26,7 +26,7 @@ In this layer, Object has only common styles and they should not have cosmetic t
    * User-defined Interface
 2. Object (premitive element)
    1. Generic (foundation, normalization by element selector)
-   2. Base (basic element style by class selector)
+   2. Base (basic element style by class selector)  
       e.g. .button, .horizontal-list, .vertical-list etc.
 3. Component (object composing)
 
