@@ -23,6 +23,8 @@ They are organized by layered architecture:
 
 * Utilities
 
+Abstraction level goes up from 4 to 1, CSS specificity goes up from 1 to 4.
+
 ## Philosophy
 
 * Structure presentation separation
