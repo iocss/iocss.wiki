@@ -14,22 +14,27 @@ The core elements of the concept are:
 
 They are organized by layered architecture:
 
-1. Interface (structure definition and naming convention)
-  * Primitive Interface
-  * User-defined Interface
-2. Object (element style)
-  1. Base (foundation, normalization for premitive element)
-3. Component (object composing)
-  1. Base (foundation, normalization for component)
-  2. Layout
-  3. Cosmetic (theming etc.)
-4. Template (Component composing and modifications for specific domain)
-  1. Project (progect-specific composing and modifications)
-  2. Page (page-specific composing and modifications)
+## Common layer (reusable)
+  1. Interface (structure definition and naming convention)
+    * Primitive Interface
+    * User-defined Interface
+  2. Object (element style)
+    1. Base (foundation, normalization for premitive element)
+  3. Component (object composing)
+    1. Base (foundation, normalization for component)
+    2. Layout
+    3. Cosmetic (theming etc.)
+
+Abstraction level goes up from 3 to 1, CSS specificity goes up from 1 to 3.
+
+## Domain layer (domain specific)
+  4. Template (Component composing and modifications for specific domain)
+    1. Project (progect-specific composing and modifications)
+    2. Page (page-specific composing and modifications)
 
 * Utilities
 
-Abstraction level goes up from 4 to 1, CSS specificity goes up from 1 to 4.
+Abstraction level goes up from Domain layer to Common layer, CSS specificity goes up from Common layer to Domain layer.
 
 ## Interface
 
