@@ -15,9 +15,9 @@ The core elements of the concept are:
 
 They are organized by layered architecture:
 
-## Layered architecture
+## Layered Architecture
 
-### Structure (Interface) layer (HTML)
+### Structure (Interface) Layer (HTML)
 
 Interface defines HTML structure and naming convention.
 For example, both [the media object](http://www.stubbornella.org/content/2010/06/25/the-media-object-saves-hundreds-of-lines-of-code/) and [the flag object](http://csswizardry.com/2013/05/the-flag-object/) without presentaion are also Interface.
@@ -26,11 +26,10 @@ For example, both [the media object](http://www.stubbornella.org/content/2010/06
 1. Interface (structure definition and naming convention)
    1. Object Interface
      * Primitive Interface
-     * User-defined Interface
    2. Component Interface
      * User-defined Interface
 
-### Presentation layer (CSS)
+### Presentation Layer (CSS)
 
 #### Base Layer (reusable CSS)
 
@@ -56,7 +55,7 @@ In this layer, Object may have cosmetic things.
 
 Scope (local to global) goes up from bottom to up and from Project layer to Base layer, CSS specificity goes up from top to down and Base layer to Project layer.
 
-### Utiliy
+#### Utiliy
 
 * Utility
 
