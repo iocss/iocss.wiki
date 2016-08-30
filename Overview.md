@@ -26,6 +26,7 @@ For example, both [the media object](http://www.stubbornella.org/content/2010/06
 1. Interface (structure definition and naming convention)
    1. Object Interface
      * Primitive Interface
+     * User-defined Interface
    2. Component Interface
      * User-defined Interface
 
