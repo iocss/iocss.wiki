@@ -10,8 +10,8 @@ IOCSS Wiki is for organization of ideas.
 The core elements of the concept are:
 
 * Interface (HTML structure and naming convention)
-* (Class) Object (element(s) with class names)
-* Component (it is also an object but consist of multiple objects)
+* Element (element(s) with class names)
+* Component (organized by multiple Elements)
 
 They are organized by layered architecture.
 
@@ -33,23 +33,23 @@ In some cases, Interface might be replaced with [Custom Elements](https://develo
 
 #### Base Layer (reusable CSS)
 
-In this layer, Object has only common styles and they should not have cosmetic things (color, border etc.).
+In this layer, Element has only common styles and they should not have cosmetic things (color, border etc.).
 
-1. Object (premitive element)
+1. Element (premitive element)
    1. Generic (foundation, normalization by element selector)
    2. Base (basic element style by class selector)  
       e.g. .button, .horizontal-list, .vertical-list etc.
-2. Component (object composing)
+2. Component (Element composing)
 
 Scope (local to global) goes up from bottom to up, CSS specificity goes down from top to down.
 
 #### Project layer (project specific CSS)
 
-In this layer, Object may have cosmetic things.
+In this layer, Element may have cosmetic things.
 
 1. Project (project-specific definitions, composing and modifications)
    1. Base
-   2. Object
+   2. Element
    3. Component
    4. Page (page-specific definitions, composing and modifications)
 
@@ -109,10 +109,10 @@ As the list interface has `<interface>__item`, you can interchangeably replace t
 User-defined Inteface is the interface whose structure isn't defined by W3C/WHATWG specs.
 A variant of Premitive Interface is also User-defined Interface if it is a domain-specific interface.
 
-## Object
+## Element
 
-Object is just like an Atom of Atomic Design.
-Object is actual concreate element that implements interface or whose child elements follow the naming convention.
+Element is just like an Atom of Atomic Design.
+Element is actual concreate element that implements interface or whose child elements follow the naming convention.
 
 ## Component
 
@@ -121,4 +121,4 @@ However, in IOCSS, it's important that everything can be a component including n
 
 ## Notes
 
-* The root element of Object, Component should not have its margin, padding, border etc.
+* The root element of Element, Component should not have its margin, padding, border etc.
