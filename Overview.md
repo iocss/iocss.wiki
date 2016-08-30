@@ -8,18 +8,20 @@ The core concept is:
 
 They are organized by layered architecture:
 
-* Interface (structure definition and naming convention)
+1. Interface (structure definition and naming convention)
   * Primitive Interface
   * User-defined Interface
-* Object (actual style definition)
-  * Base (foundation, normalization for premitive element)
-* Component (object composing)
-  * Base (foundation, normalization for component)
-  * Layout
-  * Cosmetic (theming etc.)
-* Progect-specific things
-* Page-specific things
+2. Object (element style)
+  1. Base (foundation, normalization for premitive element)
+3. Component (object composing)
+  1. Base (foundation, normalization for component)
+  2. Layout
+  3. Cosmetic (theming etc.)
+4. Template (Componet composing for specific domain)
+  1. Project (progect-specific composing, modification)
+  2. Page (page-specific composing, modification)
 
+* Utilities
 
 ## Philosophy
 
