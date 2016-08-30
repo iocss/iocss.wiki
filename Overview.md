@@ -121,4 +121,4 @@ However, in IOCSS, it's important that everything can be a component including n
 
 ## Notes
 
-* Object, Component should not have its margin, padding, border etc.
+* The root element of Object, Component should not have its margin, padding, border etc.
