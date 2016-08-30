@@ -17,9 +17,9 @@ They are organized by layered architecture:
   1. Base (foundation, normalization for component)
   2. Layout
   3. Cosmetic (theming etc.)
-4. Template (Componet composing for specific domain)
-  1. Project (progect-specific composing, modification)
-  2. Page (page-specific composing, modification)
+4. Template (Component composing and modifications for specific domain)
+  1. Project (progect-specific composing and modifications)
+  2. Page (page-specific composing and modifications)
 
 * Utilities
 
