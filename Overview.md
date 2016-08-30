@@ -1,6 +1,12 @@
 IOCSS Wiki is for organization of ideas.
 
-The core concept is:
+## Concept 
+
+* Structure presentation separation
+* Everything can be a component
+* Module-relative (font) sizing
+
+The core elements of the concept are:
 
 * Interface
 * Object
@@ -24,11 +30,6 @@ They are organized by layered architecture:
 * Utilities
 
 Abstraction level goes up from 4 to 1, CSS specificity goes up from 1 to 4.
-
-## Philosophy
-
-* Structure presentation separation
-* Everything can be a component
 
 ## Interface
 
