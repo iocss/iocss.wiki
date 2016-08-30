@@ -46,7 +46,7 @@ However, if you organize your CSS with pre/post processor, it is important.
 }
 ```
 
-As the list interface has `<interface>__item`, you can interchangeably replace the `.concreate-list` style.
+As the list interface has `<interface>__item`, you can interchangeably replace the `.list` style.
 
 ```scss
 @mixin another-list() {
