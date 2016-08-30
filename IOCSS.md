@@ -1,4 +1,4 @@
-IOCSS Wiki for organization ideas.
+IOCSS Wiki is for organization of ideas.
 
 IOCSS is organized by:
 
