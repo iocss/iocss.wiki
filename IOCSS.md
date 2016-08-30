@@ -34,7 +34,7 @@ The interface for the list element above is: list(-like) element has `<interface
 Especially, the class name of child element is important, which is also naming convention.
 As interface is a kind of abstraction, you might not directly use the class namas.
 
-However, if you organize your CSS with pre/post processor, it is important. 
+However, if you are going to organize your CSS with pre/post processor, it is important. 
 
 ```scss
 @mixin list() {
