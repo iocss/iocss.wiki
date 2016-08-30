@@ -17,22 +17,26 @@ They are organized by layered architecture:
 
 ## Layered architecture
 
-### Base layer (reusable)
-
-In this layer, Object has only common styles and they should not have cosmetic things (color, border etc.).
+### Structure layer (reusable HTML)
 
 1. Interface (structure definition and naming convention)
    * Primitive Interface
    * User-defined Interface
-2. Object (premitive element)
+2. Component
+
+### Base presentatin layer (reusable CSS)
+
+In this layer, Object has only common styles and they should not have cosmetic things (color, border etc.).
+
+1. Object (premitive element)
    1. Generic (foundation, normalization by element selector)
    2. Base (basic element style by class selector)  
       e.g. .button, .horizontal-list, .vertical-list etc.
-3. Component (object composing)
+2. Component (object composing)
 
 Scope (local to global) goes up from bottom to up, CSS specificity goes down from top to down.
 
-### Project layer (project specific)
+### Project layer (project specific HTML and CSS)
 
 In this layer, Object may have cosmetic things.
 
