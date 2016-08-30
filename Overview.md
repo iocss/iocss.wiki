@@ -1,12 +1,25 @@
 IOCSS Wiki is for organization of ideas.
 
-IOCSS is organized by:
+The core concept is:
 
 * Interface
-  * Primitive Interface
-  * User-defined Interface
 * Object
 * Component
+
+They are organized by layered architecture:
+
+* Interface (structure definition and naming convention)
+  * Primitive Interface
+  * User-defined Interface
+* Object (actual style definition)
+  * Base (foundation, normalization for premitive element)
+* Component (object composing)
+  * Base (foundation, normalization for component)
+  * Layout
+  * Cosmetic (theming etc.)
+* Progect-specific things
+* Page-specific things
+
 
 ## Philosophy
 
