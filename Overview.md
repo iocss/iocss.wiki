@@ -70,12 +70,13 @@ In IOCSS, you should add a class name to each structural elements.
 The class name convention is basically the same as BEM.
 
 ```html
-<E class="<T>">
-    <E class="<T>__item">Item</E>
+<E class="<I>">
+    <E class="<I>__item">Item</E>
 </E>
 ```
 
-`E` represents a HTML element type, `<T>` represents generic Element/Component type.
+This is a pseudo-HTML for List Interface definition. `E` represents a generic HTML element type, `<I>` represents generic Element/Component type.
+
 The List Interface above represents that list(-like) element has `<T>__item` element(s).
 
 Especially, the class name of child element is important, which is also naming convention.
