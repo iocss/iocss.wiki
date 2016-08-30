@@ -10,7 +10,7 @@ IOCSS Wiki is for organization of ideas.
 The core elements of the concept are:
 
 * Interface (HTML structure and naming convention)
-* Object
+* Object (element(s) with class names)
 * Component (it is also an object but consist of multiple objects)
 
 They are organized by layered architecture.
