@@ -17,7 +17,7 @@ They are organized by layered architecture.
 
 ## Layered Architecture
 
-### Structure (Interface) Layer (HTML)
+### Structure Layer (HTML)
 
 Interface defines HTML structure and naming convention.
 
