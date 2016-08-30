@@ -24,7 +24,7 @@ They are organized by layered architecture:
    * User-defined Interface
 2. Object (premitive element)
    1. Generic (foundation, normalization by element selector)
-   2. Base (element style by implementing interface)
+   2. Base (element style by class selector which implements interface or follows naming convention)
 3. Component (object composing)
    1. Base (foundation, normalization for component)
    2. Layout
