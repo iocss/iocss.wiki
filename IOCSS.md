@@ -70,4 +70,4 @@ Object is just like a Atom of Atomic Design.
 ## Component
 
 Component is just like Molecules and Organisms of Atomic Design
-It's important that everything can be a component including nested component.
+However, in IOCSS, it's important that everything can be a component including nested component.
