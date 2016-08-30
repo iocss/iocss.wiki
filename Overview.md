@@ -3,7 +3,7 @@ IOCSS Wiki is for organization of ideas.
 ## Concept 
 
 * Structure presentation separation
-* Layered architecture (scope/abstraction level separation)
+* Layered architecture (scope/abstraction/domain level separation)
 * Everything can be a component
 * Module-relative (font) sizing
 
