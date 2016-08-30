@@ -4,7 +4,7 @@ IOCSS Wiki is for organization of ideas.
 
 * Structure presentation separation
 * Layered architecture (scope/abstraction/domain level separation)
-* Everything can be a component
+* Everything is an object, everything can be a component
 * Module-relative (font) sizing
 
 The core elements of the concept are:
