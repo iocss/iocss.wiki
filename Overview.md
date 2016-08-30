@@ -19,23 +19,30 @@ They are organized by layered architecture:
 
 ### Base layer (reusable)
 
+In this layer, Object has only common styles and they should not have cosmetic things (color, border etc.).
+
 1. Interface (structure definition and naming convention)
    * Primitive Interface
    * User-defined Interface
 2. Object (premitive element)
    1. Generic (foundation, normalization by element selector)
-   2. Base (element style by class selector which implements interface or follows naming convention)
+   2. Base (basic element style by class selector)
+      e.g. .button, .horizontal-list, .vertical-list etc.
 3. Component (object composing)
 
 Scope (local to global) goes up from bottom to up, CSS specificity goes down from top to down.
 
-### Domain layer (domain specific)
+### Project layer (project specific)
 
-4. Domain (domain-specific definitions, component composing and modifications)
-   1. Project (project-specific definitions, composing and modifications)
-   2. Page (page-specific definitions, composing and modifications)
+In this layer, Object may have cosmetic things.
 
-Scope (local to global) goes up from bottom to up and from Domain layer to Base layer, CSS specificity goes up from top to down and Base layer to Domain layer.
+4. Project (project-specific definitions, composing and modifications)
+   1. Base
+   2. Object
+   3. Component
+   4. Page (page-specific definitions, composing and modifications)
+
+Scope (local to global) goes up from bottom to up and from Project layer to Base layer, CSS specificity goes up from top to down and Base layer to Project layer.
 
 ### Utiliy
 
@@ -100,3 +107,7 @@ Object is actual concreate element that implements interface or whose child elem
 
 Component is just like Molecules and Organisms of Atomic Design
 However, in IOCSS, it's important that everything can be a component including nested component.
+
+## Notes
+
+* Object, Component should not have its margin, padding, border etc.
