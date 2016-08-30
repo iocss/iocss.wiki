@@ -111,12 +111,17 @@ A variant of Premitive Interface is also User-defined Interface if it is a domai
 
 ## Element
 
-Element is just like an Atom of Atomic Design.
+What Element is like:
+* Element in BEM
+* Atom in Atomic Design
+
 Element is actual concreate element that implements interface or whose child elements follow the naming convention.
 
 ## Component
+What Component is like:
+* Block in BEM
+* Molecules and Organisms in Atomic Design
 
-Component is just like Molecules and Organisms of Atomic Design
 However, in IOCSS, it's important that everything can be a component including nested component.
 
 ## Notes
