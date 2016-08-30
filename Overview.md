@@ -77,7 +77,7 @@ The class name convention is basically the same as BEM.
 
 This is a pseudo-HTML for List Interface definition. `E` represents a generic HTML element type, `<I>` represents generic Element/Component type.
 
-The List Interface above represents that list(-like) element has `<T>__item` element(s).
+The List Interface above represents that list(-like) element has `<I>__item` element(s).
 
 Especially, the class name of child element is important, which is also naming convention.
 As interface is a kind of abstraction, you might not directly use the class namas.
@@ -85,8 +85,8 @@ As interface is a kind of abstraction, you might not directly use the class nama
 However, if you are going to organize your CSS with pre/post processor, it is important. 
 
 ```scss
-@mixin list() {
-    &__item {}    // This is an element of the interface for list.
+@mixin list() {    // list() implements List Interface
+    &__item {}     // and <I>__item is an element of the interface.
 }
 
 .list {
@@ -94,11 +94,11 @@ However, if you are going to organize your CSS with pre/post processor, it is im
 }
 ```
 
-As the list interface has `<interface>__item`, you can interchangeably replace the `.list` style.
+As the list interface has `<I>__item`, you can interchangeably replace the `.list` style.
 
 ```scss
-@mixin another-list() {
-    &__item {}    // This is an element of the interface for list.
+@mixin another-list() {    // list() implements List Interface
+    &__item {}             // <I>__item is an element of the interface.
 }
 
 .list {
