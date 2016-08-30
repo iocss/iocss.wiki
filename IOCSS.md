@@ -66,6 +66,7 @@ A variant of Premitive Interface is also User-defined Interface if it is a domai
 ## Object
 
 Object is just like an Atom of Atomic Design.
+Object is actual concreate element that implements interface or whose child elements follow the naming convention.
 
 ## Component
 
