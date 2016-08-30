@@ -85,8 +85,8 @@ As interface is a kind of abstraction, you might not directly use the class nama
 However, if you are going to organize your CSS with pre/post processor, it is important. 
 
 ```scss
-@mixin list() {    // list() implements List Interface
-    &__item {}     // and <I>__item is an element of the interface.
+@mixin list() {    // `list()` implements List Interface
+    &__item {}     // and `<I>__item` is an element of the interface.
 }
 
 .list {
@@ -97,8 +97,8 @@ However, if you are going to organize your CSS with pre/post processor, it is im
 As the list interface has `<I>__item`, you can interchangeably replace the `.list` style.
 
 ```scss
-@mixin another-list() {    // list() implements List Interface
-    &__item {}             // <I>__item is an element of the interface.
+@mixin another-list() {    // `another-list()` implements List Interface
+    &__item {}             // and `<I>__item` is an element of the interface.
 }
 
 .list {
