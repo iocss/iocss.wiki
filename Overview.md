@@ -26,7 +26,6 @@ They are organized by layered architecture:
    1. Generic (foundation, normalization by element selector)
    2. Base (element style by class selector which implements interface or follows naming convention)
 3. Component (object composing)
-   1. Base (foundation, normalization for component)
 
 Scope (local to global) goes up from bottom to up, CSS specificity goes down from top to down.
 
@@ -34,13 +33,7 @@ Scope (local to global) goes up from bottom to up, CSS specificity goes down fro
 
 4. Domain (domain-specific definitions, component composing and modifications)
    1. Project (progect-specific definitions, composing and modifications)
-      1. Base (foundation, normalization for component)
-      2. Layout
-      3. Cosmetic (theming etc.)
    2. Page (page-specific definitions, composing and modifications)
-      1. Base (foundation, normalization for component)
-      2. Layout
-      3. Cosmetic (theming etc.)
 
 Scope (local to global) goes up from bottom to up and from Domain layer to Base layer, CSS specificity goes up from top to down and Base layer to Domain layer.
 
