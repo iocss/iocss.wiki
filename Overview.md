@@ -19,10 +19,14 @@ They are organized by layered architecture:
 
 ### Structure layer (HTML)
 
+Interface is structure level Object and Component.
+
 1. Interface (structure definition and naming convention)
-   * Primitive Interface
-   * User-defined Interface
-2. Component
+   1. Object
+     * Primitive Interface
+     * User-defined Interface
+   2. Component
+     * User-defined Interface
 
 ### Presentatin layer (CSS)
 
@@ -42,7 +46,7 @@ Scope (local to global) goes up from bottom to up, CSS specificity goes down fro
 
 In this layer, Object may have cosmetic things.
 
-4. Project (project-specific definitions, composing and modifications)
+1. Project (project-specific definitions, composing and modifications)
    1. Base
    2. Object
    3. Component
