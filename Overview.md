@@ -9,7 +9,7 @@ IOCSS Wiki is for organization of ideas.
 
 The core elements of the concept are:
 
-* Interface
+* Interface (HTML structure and naming convention)
 * Object
 * Component (is also an object)
 
@@ -25,10 +25,7 @@ For example, both [the media object](http://www.stubbornella.org/content/2010/06
 
 1. Interface (structure definition and naming convention)
    1. Object Interface
-     * Primitive Interface
-     * User-defined Interface
    2. Component Interface
-     * User-defined Interface
 
 Interface can be replaced with [Custom Elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Custom_Elements) of [Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components)
 
