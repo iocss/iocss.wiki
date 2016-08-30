@@ -15,7 +15,9 @@ The core elements of the concept are:
 
 They are organized by layered architecture:
 
-## Base layer (reusable)
+## Layered architecture
+
+### Base layer (reusable)
 
 1. Interface (structure definition and naming convention)
    * Primitive Interface
@@ -29,7 +31,7 @@ They are organized by layered architecture:
 
 Scope (local to global) goes up from bottom to up, CSS specificity goes down from top to down.
 
-## Domain layer (domain specific)
+### Domain layer (domain specific)
 
 4. Domain (Definitions, Component composing and modifications for specific domain)
    1. Project (progect-specific composing and modifications)
