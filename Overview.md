@@ -3,6 +3,7 @@ IOCSS Wiki is for organization of ideas.
 ## Concept 
 
 * Structure presentation separation
+* Scoped and Layered architecture
 * Everything can be a component
 * Module-relative (font) sizing
 
@@ -26,7 +27,7 @@ They are organized by layered architecture:
    2. Layout
    3. Cosmetic (theming etc.)
 
-Abstraction level goes up from bottom to up, CSS specificity goes down from top to down.
+Scope (local to global) goes up from bottom to up, CSS specificity goes down from top to down.
 
 ## Domain layer (domain specific)
 
@@ -34,7 +35,7 @@ Abstraction level goes up from bottom to up, CSS specificity goes down from top 
    1. Project (progect-specific composing and modifications)
    2. Page (page-specific composing and modifications)
 
-Abstraction level goes up from bottom to up and from Domain layer to Base layer, CSS specificity goes up from top to down and Base layer to Domain layer.
+Scope (local to global) goes up from bottom to up and from Domain layer to Base layer, CSS specificity goes up from top to down and Base layer to Domain layer.
 
 ## Utiliy
 
